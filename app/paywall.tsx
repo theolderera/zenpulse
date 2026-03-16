@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { View, StyleSheet, ScrollView, TouchableOpacity, ImageBackground } from 'react-native';
 import { Text, Title, Paragraph, Button, useTheme } from 'react-native-paper';
-import { useRouter } from 'react-next';
+import { useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useSubscription } from '../context/SubscriptionContext';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
